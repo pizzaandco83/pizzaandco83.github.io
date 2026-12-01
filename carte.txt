@@ -5,33 +5,40 @@
 #   Pour changer quelque chose : modifiez le texte, puis cliquez sur
 #   « Commit changes ». Le site se met à jour tout seul en quelques minutes.
 #
-#     == Pizzas                       → un onglet de la carte
-#     -- Les classiques | petit texte → un bloc (le petit texte après | est facultatif)
-#     Margherita | 10 € | description | nouveau
-#                                     → un plat : nom | prix | description | nouveau
-#     note: texte                     → une petite phrase sous le bloc
-#     tags: Coca, Eau, Bière          → une liste de petites étiquettes
-#
-#   Pour retirer un plat : supprimez sa ligne.
-#   Les lignes qui commencent par # ne s'affichent pas sur le site.
-#  ================================================================
-
-== INFOS
-# Message en haut du site (fermeture exceptionnelle, concours…). Laissez vide pour ne rien afficher.
-annonce:
-telephone: 07 87 60 12 34
-accroche: Pâte biga napolitaine et bons produits, cuite au camion devant vous. À emporter, du mardi au dimanche.
-bandeau: Pizzaiolo champion du monde 2024 en équipe, Pâte biga napolitaine, La Cadière-d'Azur, 07 87 60 12 34
-note_google: 4,9
-avis_google: 375
-
-#  ================================================================
-#   LA CARTE   (MAQUETTE : les pizzas et leurs prix sont à recopier depuis la vraie carte)
-#  ================================================================
-
-== Pizzas
--- Nos pizzas | pâte biga napoletana
-note: Ici, toutes vos pizzas avec leurs prix, recopiées depuis votre carte.
+#     == Pizzas
+-- Les traditions | base tomate, fior di latte
+Margherita | 11,00 € | La vraie napolitaine : tomate, fior di latte, basilic, huile d'olive
+Marinara | 11,00 € | La vraie napolitaine : tomate, carpaccio d'ail, basilic, huile d'olive
+Napoli | 11,00 € | Tomate, anchois, câpres, fior di latte
+Prosciutto | 11,50 € | Tomate, jambon, fior di latte
+Regina | 12,50 € | Tomate, jambon, champignons, fior di latte
+Regina anchois | 13,00 € | Tomate, jambon, champignons, anchois, fior di latte
+4 Saisons | 13,50 € | Tomate, jambon, champignons, artichauts, fior di latte
+Orientale | 13,50 € | Tomate, merguez, poivrons, fior di latte
+Italienne | 13,50 € | Tomate, spianata piquante, poivrons cuisinés, fior di latte
+Corsica | 13,50 € | Tomate, figatelli, brousse, fior di latte
+3 Fromages | 13,50 € | Tomate, gorgonzola, reblochon, fior di latte
+Cannibale | 13,50 € | Tomate, bœuf haché, spianata piquante, lardons, oignons frais, fior di latte
+Burger | 13,50 € | Tomate, bœuf haché, cheddar, cornichons, oignons frais, tomate fraîche
+Arménienne | 13,50 € | Tomate, bœuf haché, poivrons cuisinés, oignons frais et confits
+Grecque | 13,50 € | Tomate, aubergines grillées, bœuf haché, feta, fior di latte
+Provençale | 13,50 € | Tomate, poivrons cuisinés, aubergines grillées, tomates fraîches, pignons de pin, parmesan
+Végétarienne | 13,50 € | Tomate, courgettes et aubergines grillées, fior di latte, huile d'olive
+Calzone | 13,50 € | Tomate, jambon, champignons, fior di latte, jaune d'œuf
+La Compagnon | 16,00 € | La pizza créée tous les deux mois par les Compagnons pizzaïolos
+-- Les blanches | base crème fraîche
+Tartiflette | 13,50 € | Lardons, pommes de terre, reblochon, oignons frais, emmental
+Curry | 13,50 € | Poulet, curry, oignons crispy et confits maison, fior di latte
+Gratinée | 13,50 € | Lardons, emmental, oignons frais
+Kebab | 13,50 € | Kebab, oignons frais, emmental, tomate fraîche
+Chèvre miel | 13,50 € | Chèvre, fior di latte, filet de miel
+Norvégienne | 15,00 € | Saumon, câpres, fior di latte, citron, huile d'olive
+Truffe | 15,00 € | Crème à la truffe d'été, jambon, scamorza fumée, fior di latte
+-- Les innovantes | garnies à la sortie du four
+Burrata Parme | 16,00 € | Tomate, jambon de Parme 18 mois, burrata 125 g, tomates confites, grana padano, roquette, pesto
+Burrata légumes | 15,00 € | Tomate, aubergines grillées, poivrons cuisinés, burrata 125 g, grana padano, roquette, pesto
+Cavalier | 15,00 € | Crème de pistache, fior di latte, burrata 125 g, mortadelle à la pistache, roquette, éclats de pistache
+note: Tout supplément 1 €, tout changement 1 €, supplément burrata 4,50 €. Carte de 2023 relevée sur votre Instagram : recettes et prix à confirmer.
 
 == Il Nido di Gnocchi
 -- Il Nido di Gnocchi | la nouveauté
@@ -41,8 +48,12 @@ Truffe & jambon blanc | 13,90 € | | nouveau
 note: Fait maison.
 
 == Desserts
--- Desserts maison
-Tiramisu maison | | Prix à confirmer
+-- Les pizzas desserts | en calzone
+Nutella | 11,00 € | Nutella
+Cookies | 12,00 € | Nutella, cookies, ricotta
+Spéculoos | 12,00 € | Spéculoos, caramel beurre salé, ricotta
+-- Tiramisu maison
+Tiramisu | 4,50 € | Prix 2023, à confirmer
 note: Le Pizznuts, le « monstre gourmand » (pâte à pizza, Nutella, pistaches), n'est pas à la carte : demandez-le à Francine !
 
 #  ================================================================
