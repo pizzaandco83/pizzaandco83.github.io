@@ -134,6 +134,16 @@ h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size
 .slot b{display:block;font-family:var(--marker);font-weight:400;color:var(--gold);font-size:23px;margin-bottom:4px}
 
 /* la biga : bande crème */
+.pie img,.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph{margin:0;border-radius:18px;overflow:hidden;background:#1c1714;box-shadow:0 0 0 1px var(--line)}
+.chef .ph{aspect-ratio:16/11}
+.four{padding-top:56px;padding-bottom:56px}
+.four .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.four .grid .ph{aspect-ratio:4/5}
+.four .grid .ph:nth-child(2){transform:translateY(18px)}
+.four .truck{aspect-ratio:1366/585;margin-top:40px}
+.four figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+@media (max-width:520px){.four .grid{grid-template-columns:1fr 1fr}.four .grid .ph:nth-child(3){grid-column:1/-1;aspect-ratio:16/11}.four .grid .ph:nth-child(2){transform:none}}
 .dough{background:var(--cream);color:var(--ink);position:relative;overflow:hidden}
 .dough .wrap{display:grid;gap:18px;padding-top:50px;padding-bottom:50px}
 @media (min-width:860px){.dough .wrap{grid-template-columns:auto 1fr;align-items:center;gap:44px}}
@@ -255,7 +265,7 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
     </div>
     <div class="plate">
       <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs><text><textPath href="#c">PIZZA AND CO ✦ BIGA NAPOLETANA ✦ LA CADIÈRE-D'AZUR ✦</textPath></text></svg>
-      <div class="pie"><div><b>Votre plus<br>belle pizza</b><small>photo vue du dessus</small></div></div>
+      <div class="pie"><img src="photo-pizza.jpg" alt="Une pizza de Pizza and Co : burrata, jambon cru, roquette et tomates cerises" width="585" height="585"></div>
       <div class="sticker" aria-hidden="true"><b>4,9 ★</b><small>375 avis<br>Google</small></div>
     </div>
   </div>
@@ -278,7 +288,7 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
     </div>
     <div class="base" aria-hidden="true"></div>
     <div class="chef">
-      <div class="slot"><div><b>Photo du concours</b>l'équipe à Rome, la coupe</div></div>
+      <figure class="ph"><img src="photo-equipe.jpg" alt="Le pizzaïolo de Pizza and Co avec son équipe et la coupe, au concours" width="851" height="585" loading="lazy"></figure>
       <blockquote>« Qualité et saveurs authentiques. »<small>La devise de Pizza and Co, tous les soirs au camion.</small></blockquote>
     </div>
   </div>
@@ -291,6 +301,20 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
       <p>La pâte des pizzaïolos napolitains : une pré-pâte qu'on laisse fermenter longtemps avant de faire la pâte.</p>
       <p>Résultat : une pizza légère, des bords qui gonflent, et une pâte qui se digère bien.</p>
     </div>
+  </div>
+</section>
+
+<section class="block four" id="four" aria-labelledby="four-t">
+  <div class="wrap">
+    <span class="kick">tout chaud</span>
+    <h2 id="four-t">Ça sort du four</h2>
+    <div class="grid">
+      <figure class="ph"><img src="photo-four.jpg" alt="Une pizza qui sort du four" width="468" height="585" loading="lazy"></figure>
+      <figure class="ph"><img src="photo-feu.jpg" alt="Une pizza devant le feu de bois" width="468" height="585" loading="lazy"></figure>
+      <figure class="ph"><img src="photo-pizzaiolo.jpg" alt="Le pizzaïolo enfourne une pizza" width="468" height="585" loading="lazy"></figure>
+    </div>
+    <figure class="ph truck"><img src="photo-camion.jpg" alt="Le camion pizza Biga Napoletana" width="1366" height="585" loading="lazy"></figure>
+    <figcaption>Photos tirées de votre Instagram, pour la maquette.</figcaption>
   </div>
 </section>
 
