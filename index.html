@@ -173,6 +173,12 @@ h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size
 .d{color:var(--muted);font-size:14px;padding-bottom:6px}
 .card .note{color:#d9cfbf;font-size:14.5px;padding:6px 0 14px;font-style:italic}
 .new{font-style:normal;display:inline-block;font-size:11px;font-weight:800;background:var(--green);color:#fff;border-radius:6px;padding:2px 6px;margin-left:6px;vertical-align:3px}
+[hidden]{display:none!important}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 16px}
+.chip{font:700 14px var(--body);color:var(--cream);background:var(--ink3);border:1px solid var(--line);border-radius:99px;padding:8px 13px;cursor:pointer}
+.chip small{font-size:12px;opacity:.6;margin-left:2px}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
 .tags span{background:var(--ink3);border-radius:99px;padding:5px 11px;font-size:13.5px;font-weight:600}
 .allerg{color:var(--muted);font-size:13.5px;margin-top:12px}
@@ -537,6 +543,52 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
     });
   }
 
+
+  // Filtres de la carte : un clic sur « Viande », « Végétarienne »… n'affiche que ces pizzas.
+  var FILTRES = [
+    ['tout', 'Toutes', null],
+    ['viande', 'Viande', /jambon|merguez|b(œ|oe)uf|lardon|kebab|poulet|figatelli|spianata|mortadelle|parme(?!san)|chorizo/],
+    ['poisson', 'Poisson', /anchois|saumon|thon/],
+    ['vege', 'Végétarienne', null],
+    ['fromage', 'Fromages', /gorgonzola|reblochon|ch(è|e)vre|feta|brousse|burrata|scamorza|cheddar|3 fromages/],
+    ['piquant', 'Piquante', /piquant|spianata|merguez|curry/],
+    ['blanche', 'Base crème', null]
+  ];
+  function initFilters(scope) {
+    var panel = scope.querySelector('.panel');
+    if (!panel || panel.querySelector('.filters')) return;
+    var items = [];
+    [].slice.call(panel.querySelectorAll('.card')).forEach(function (card) {
+      var h3 = card.querySelector('h3'), blanche = /blanche|crème/i.test(h3 ? h3.textContent : '');
+      [].slice.call(card.querySelectorAll('.row')).forEach(function (row) {
+        var d = row.nextElementSibling && row.nextElementSibling.classList.contains('d') ? row.nextElementSibling : null;
+        var txt = (row.textContent + ' ' + (d ? d.textContent : '')).toLowerCase();
+        var viande = FILTRES[1][2].test(txt), poisson = FILTRES[2][2].test(txt);
+        var tags = { tout: true, viande: viande, poisson: poisson, vege: !viande && !poisson && !/compagnon/.test(txt), fromage: FILTRES[4][2].test(txt), piquant: FILTRES[5][2].test(txt), blanche: blanche };
+        items.push({ row: row, d: d, card: card, tags: tags });
+      });
+    });
+    if (items.length < 6) return;
+    var bar = document.createElement('div');
+    bar.className = 'filters'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Filtrer les pizzas');
+    FILTRES.forEach(function (f) {
+      var n = items.filter(function (it) { return it.tags[f[0]]; }).length;
+      if (!n) return;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip'; b.setAttribute('aria-pressed', f[0] === 'tout');
+      b.textContent = f[1] + ' ' ; var c = document.createElement('small'); c.textContent = n; b.appendChild(c);
+      b.addEventListener('click', function () {
+        [].slice.call(bar.children).forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        items.forEach(function (it) { var on = it.tags[f[0]]; it.row.hidden = !on; if (it.d) it.d.hidden = !on; });
+        [].slice.call(panel.querySelectorAll('.card')).forEach(function (card) {
+          card.hidden = !items.some(function (it) { return it.card === card && it.tags[f[0]]; });
+        });
+      });
+      bar.appendChild(b);
+    });
+    panel.insertBefore(bar, panel.firstChild);
+  }
+
   function updateStatus() {
     var rows = [].slice.call(document.querySelectorAll('#hours [data-d]')), H = {};
     for (var d = 0; d < 7; d++) H[d] = [];
@@ -562,7 +614,7 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
 
   function apply(data) {
     var carte = document.getElementById('carte-app'), hours = document.getElementById('hours');
-    if (carte && data.tabs.length) { carte.innerHTML = renderCarte(data); initTabs(carte); }
+    if (carte && data.tabs.length) { carte.innerHTML = renderCarte(data); initTabs(carte); initFilters(carte); }
     if (hours && data.hours.length) hours.innerHTML = renderHours(data);
     applyInfos(data.infos || {});
     updateStatus();
@@ -574,7 +626,7 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
 
   // Au chargement : carte déjà présente dans la page ; on relit carte.txt pour avoir la dernière version.
   var carte = document.getElementById('carte-app');
-  if (carte) initTabs(carte);
+  if (carte) { initTabs(carte); initFilters(carte); }
   updateStatus();
   if (location.protocol !== 'file:' && window.fetch) {
     fetch('carte.txt', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : null; })
