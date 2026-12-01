@@ -1,0 +1,59 @@
+#  ================================================================
+#   TOUT LE CONTENU MODIFIABLE DU SITE DE PIZZA AND CO
+#  ================================================================
+#
+#   Pour changer quelque chose : modifiez le texte, puis cliquez sur
+#   « Commit changes ». Le site se met à jour tout seul en quelques minutes.
+#
+#     == Pizzas                       → un onglet de la carte
+#     -- Les classiques | petit texte → un bloc (le petit texte après | est facultatif)
+#     Margherita | 10 € | description | nouveau
+#                                     → un plat : nom | prix | description | nouveau
+#     note: texte                     → une petite phrase sous le bloc
+#     tags: Coca, Eau, Bière          → une liste de petites étiquettes
+#
+#   Pour retirer un plat : supprimez sa ligne.
+#   Les lignes qui commencent par # ne s'affichent pas sur le site.
+#  ================================================================
+
+== INFOS
+# Message en haut du site (fermeture exceptionnelle, concours…). Laissez vide pour ne rien afficher.
+annonce:
+telephone: 07 87 60 12 34
+accroche: Pâte biga napolitaine et bons produits, cuite au camion devant vous. À emporter, du mardi au dimanche.
+bandeau: Pizzaiolo champion du monde 2024 en équipe, Pâte biga napolitaine, La Cadière-d'Azur, 07 87 60 12 34
+note_google: 4,9
+avis_google: 375
+
+#  ================================================================
+#   LA CARTE   (MAQUETTE : les pizzas et leurs prix sont à recopier depuis la vraie carte)
+#  ================================================================
+
+== Pizzas
+-- Nos pizzas | pâte biga napoletana
+note: Ici, toutes vos pizzas avec leurs prix, recopiées depuis votre carte.
+
+== Il Nido di Gnocchi
+-- Il Nido di Gnocchi | la nouveauté
+À la tomate | 10,90 € | Des gnocchis fondants dans un nid de pâte à pizza croustillante | nouveau
+Burrata & jambon de Parme | 13,90 € | | nouveau
+Truffe & jambon blanc | 13,90 € | | nouveau
+note: Fait maison.
+
+== Desserts
+-- Desserts maison
+Tiramisu maison | | Prix à confirmer
+note: Le Pizznuts, le « monstre gourmand » (pâte à pizza, Nutella, pistaches), n'est pas à la carte : demandez-le à Francine !
+
+#  ================================================================
+#   HORAIRES  (jour | horaires)   écrivez « Fermé » pour un jour fermé
+#  ================================================================
+
+== HORAIRES
+Mardi | 17h30 – 21h30
+Mercredi | 17h30 – 21h30
+Jeudi | 17h30 – 21h30
+Vendredi | 17h30 – 21h30
+Samedi | 17h30 – 21h30
+Dimanche | 17h30 – 21h30
+Lundi | Fermé
