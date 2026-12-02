@@ -11,9 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://pizzaandco83.github.io/">
-<meta property="og:image" content="https://pizzaandco83.github.io/photo-pizza.jpg">
+<meta property="og:image" content="https://pizzaandco83.github.io/images/photo-pizza.jpg">
 <link rel="canonical" href="https://pizzaandco83.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza and Co","url":"https://pizzaandco83.github.io/","image":"https://pizzaandco83.github.io/photo-pizza.jpg","telephone":"+33787601234","address":{"@type":"PostalAddress","streetAddress":"121 route de la Cadière","postalCode":"83740","addressLocality":"La Cadière-d'Azur","addressRegion":"Var","addressCountry":"FR"},"servesCuisine":["Pizza","Pizza napolitaine","Italien"],"priceRange":"€","acceptsReservations":false,"sameAs":["https://www.instagram.com/_pizza.and.co_/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"17:30","closes":"21:30"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza and Co","url":"https://pizzaandco83.github.io/","image":"https://pizzaandco83.github.io/images/photo-pizza.jpg","telephone":"+33787601234","address":{"@type":"PostalAddress","streetAddress":"121 route de la Cadière","postalCode":"83740","addressLocality":"La Cadière-d'Azur","addressRegion":"Var","addressCountry":"FR"},"servesCuisine":["Pizza","Pizza napolitaine","Italien"],"priceRange":"€","acceptsReservations":false,"sameAs":["https://www.instagram.com/_pizza.and.co_/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"17:30","closes":"21:30"}]}</script>
 <title>Pizza and Co - Food truck pizza à La Cadière-d'Azur</title>
 <meta name="description" content="Pizza and Co, food truck pizza à La Cadière-d'Azur (Var). Pâte biga napolitaine, pizzaiolo champion du monde 2024 en équipe. Du mardi au dimanche, 17h30-21h30. 07 87 60 12 34.">
 <style>
@@ -143,7 +143,10 @@ h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size
 .four .grid .ph{aspect-ratio:4/5}
 .four .grid .ph:nth-child(2){transform:translateY(18px)}
 .four .truck{aspect-ratio:1366/585;margin-top:40px}
-.four .truck img{transform:scale(1.13)}
+.gal-t{font-family:var(--marker);font-weight:400;color:var(--gold);font-size:clamp(22px,5.6vw,28px);margin:44px 0 14px;transform:rotate(-1deg)}
+.galerie{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.galerie .ph{aspect-ratio:1}
+@media (min-width:860px){.galerie{grid-template-columns:repeat(4,1fr);gap:14px}}
 .four figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 @media (max-width:520px){.four .grid{grid-template-columns:1fr 1fr}.four .grid .ph:nth-child(3){grid-column:1/-1;aspect-ratio:16/11}.four .grid .ph:nth-child(2){transform:none}}
 .dough{background:var(--cream);color:var(--ink);position:relative;overflow:hidden}
@@ -152,7 +155,9 @@ h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size
 .dough .word{font-family:var(--display);font-size:clamp(84px,28vw,170px);line-height:.85;text-transform:uppercase;color:var(--red)}
 .dough .word small{display:block;font-family:var(--marker);text-transform:none;font-size:clamp(20px,5vw,26px);color:var(--green);margin-top:8px;transform:rotate(-2deg)}
 .dough p{font-size:clamp(17px,4.4vw,20px);max-width:40ch;font-weight:600}
-.dough p + p{margin-top:12px;font-weight:400;color:#5a4f46;font-size:15.5px}
+.dough p + p{margin-top:12px;font-weight:400;color:#5a4f46;font-size:16px;line-height:1.55}
+.dough p.sign{font-family:var(--marker);font-size:clamp(19px,4.8vw,22px);line-height:1.35;color:var(--red);transform:rotate(-1deg);margin-top:16px}
+.dough p.biga-def{font-size:14px;color:#6b6057;margin-top:18px;padding-top:12px;border-top:1px solid rgba(21,17,15,.15)}
 
 /* la carte : ardoise */
 .board{margin-top:24px;background:#1b1715;border:1px solid var(--line);border-radius:22px;padding:6px 16px 10px;box-shadow:inset 0 0 80px rgba(0,0,0,.45)}
@@ -272,7 +277,7 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
     </div>
     <div class="plate">
       <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs><text><textPath href="#c">PIZZA AND CO ✦ BIGA NAPOLETANA ✦ LA CADIÈRE-D'AZUR ✦</textPath></text></svg>
-      <div class="pie"><img src="photo-pizza.jpg" alt="Une pizza de Pizza and Co : burrata, jambon cru, roquette et tomates cerises" width="585" height="585"></div>
+      <div class="pie"><img src="images/photo-pizza.jpg" alt="Une pizza de Pizza and Co : burrata, mortadelle, pistache et tomates cerises" width="900" height="900"></div>
       <div class="sticker" aria-hidden="true"><b>4,9 ★</b><small>375 avis<br>Google</small></div>
     </div>
   </div>
@@ -295,7 +300,7 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
     </div>
     <div class="base" aria-hidden="true"></div>
     <div class="chef">
-      <figure class="ph"><img src="photo-equipe.jpg" alt="Le pizzaïolo de Pizza and Co avec son équipe et la coupe, au concours" width="851" height="585" loading="lazy"></figure>
+      <figure class="ph"><img src="images/photo-equipe.jpg" alt="Les pizzaïolos de Pizza and Co avec la coupe de la Pizza World Cup" width="1200" height="825" loading="lazy"></figure>
       <blockquote>« Qualité et saveurs authentiques. »<small>La devise de Pizza and Co, tous les soirs au camion.</small></blockquote>
     </div>
   </div>
@@ -305,8 +310,10 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
   <div class="wrap">
     <div class="word" id="biga-t">Biga<small>napoletana</small></div>
     <div>
-      <p>La pâte des pizzaïolos napolitains : une pré-pâte qu'on laisse fermenter longtemps avant de faire la pâte.</p>
-      <p>Résultat : une pizza légère, des bords qui gonflent, et une pâte qui se digère bien.</p>
+      <p>Chez nous, la qualité est avant tout une histoire de passion et d’amour du métier.</p>
+      <p>Nous avons à cœur de travailler avec des farines iséroises du Moulin du Trièves, des produits soigneusement sélectionnés et des produits italiens choisis pour leur authenticité et leur qualité. Chaque ingrédient est choisi avec exigence pour vous offrir le meilleur, dans le respect du savoir-faire et de la tradition.</p>
+      <p class="sign">Parce que le goût des bonnes choses commence par l’amour du travail bien fait.</p>
+      <p class="biga-def">Biga napoletana : une pré-pâte qui fermente longtemps, pour une pizza légère qui se digère bien.</p>
     </div>
   </div>
 </section>
@@ -316,11 +323,26 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
     <span class="kick">tout chaud</span>
     <h2 id="four-t">Ça sort du four</h2>
     <div class="grid">
-      <figure class="ph"><img src="photo-four.jpg" alt="Une pizza qui sort du four" width="468" height="585" loading="lazy"></figure>
-      <figure class="ph"><img src="photo-feu.jpg" alt="Une pizza devant le feu de bois" width="468" height="585" loading="lazy"></figure>
-      <figure class="ph"><img src="photo-pizzaiolo.jpg" alt="Le pizzaïolo enfourne une pizza" width="468" height="585" loading="lazy"></figure>
+      <figure class="ph"><img src="images/photo-four.jpg" alt="Une margherita devant le four Biga Napoletana" width="720" height="900" loading="lazy"></figure>
+      <figure class="ph"><img src="images/photo-feu.jpg" alt="Une pizza qui cuit dans le four" width="720" height="900" loading="lazy"></figure>
+      <figure class="ph"><img src="images/photo-pizzaiolo.jpg" alt="Des pizzas prêtes sur le comptoir du camion" width="720" height="900" loading="lazy"></figure>
     </div>
-    <figure class="ph truck"><img src="photo-camion.jpg" alt="Le camion pizza Biga Napoletana" width="1366" height="585" loading="lazy"></figure>
+    <figure class="ph truck"><img src="images/photo-camion.jpg" alt="Le camion de Pizza and Co et sa terrasse" width="1366" height="585" loading="lazy"></figure>
+    <h3 class="gal-t">Quelques pizzas</h3>
+    <ul class="galerie">
+      <li><figure class="ph"><img src="images/galerie-1.jpg" alt="Pizza à la courge, saucisse, mozzarella et épinards" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-2.jpg" alt="Pizza à la pancetta, roquette, billes de mozzarella et balsamique" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-3.jpg" alt="Pizza au jambon cru, pousses d'épinards et noisettes" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-4.jpg" alt="Pizza de concours au pesto, radis et crème d'œuf" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-5.jpg" alt="Pizza blanche au saumon, ravioles, tomates cerises et olives" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-6.jpg" alt="La pizza du moment au saumon, devant son ardoise" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-7.jpg" alt="Pizza aux aubergines, viande effilochée, tomates cerises et pistaches" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-9.jpg" alt="Pizza au salami grillé et mozzarella" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-8.jpg" alt="Les deux pizzaïolos de Pizza and Co avec leurs médailles, dans le camion" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-10.jpg" alt="Le jeune pizzaïolo de Pizza and Co, deuxième en Margherita à la Pizza World Cup 2024" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-11.jpg" alt="Le pizzaïolo de Pizza and Co en concours à la Pizza World Cup" width="800" height="800" loading="lazy"></figure></li>
+      <li><figure class="ph"><img src="images/galerie-12.jpg" alt="Le pizzaïolo de Pizza and Co avec sa pizza au championnat de France" width="600" height="600" loading="lazy"></figure></li>
+    </ul>
   </div>
 </section>
 
