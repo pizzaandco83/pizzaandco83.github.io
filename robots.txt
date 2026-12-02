@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /modifier/
+
+Sitemap: https://pizzaandco83.github.io/sitemap.xml

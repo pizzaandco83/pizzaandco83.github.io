@@ -2,8 +2,9 @@
 #   TOUT LE CONTENU MODIFIABLE DU SITE DE PIZZA AND CO
 #  ================================================================
 #
-#   Pour changer quelque chose : modifiez le texte, puis cliquez sur
-#   « Commit changes ». Le site se met à jour tout seul en quelques minutes.
+#   Le plus simple : la page « Modifier la carte » du site
+#   (https://pizzaandco83.github.io/modifier/).
+#   Sinon, modifiez ce fichier puis cliquez sur « Commit changes ».
 #
 #     == Pizzas
 -- Les traditions | base tomate, fior di latte
@@ -38,7 +39,7 @@ Truffe | 15,00 € | Crème à la truffe d'été, jambon, scamorza fumée, fior 
 Burrata Parme | 16,00 € | Tomate, jambon de Parme 18 mois, burrata 125 g, tomates confites, grana padano, roquette, pesto
 Burrata légumes | 15,00 € | Tomate, aubergines grillées, poivrons cuisinés, burrata 125 g, grana padano, roquette, pesto
 Cavalier | 15,00 € | Crème de pistache, fior di latte, burrata 125 g, mortadelle à la pistache, roquette, éclats de pistache
-note: Tout supplément 1 €, tout changement 1 €, supplément burrata 4,50 €. Carte de 2023 relevée sur votre Instagram : recettes et prix à confirmer.
+note: Tout supplément 1 €, tout changement 1 €, supplément burrata 4,50 €.
 
 == Il Nido di Gnocchi
 -- Il Nido di Gnocchi | la nouveauté
@@ -53,7 +54,7 @@ Nutella | 11,00 € | Nutella
 Cookies | 12,00 € | Nutella, cookies, ricotta
 Spéculoos | 12,00 € | Spéculoos, caramel beurre salé, ricotta
 -- Tiramisu maison
-Tiramisu | 4,50 € | Prix 2023, à confirmer
+Tiramisu | 4,50 €
 note: Le Pizznuts, le « monstre gourmand » (pâte à pizza, Nutella, pistaches), n'est pas à la carte : demandez-le à Francine !
 
 #  ================================================================
@@ -68,3 +69,15 @@ Vendredi | 17h30 – 21h30
 Samedi | 17h30 – 21h30
 Dimanche | 17h30 – 21h30
 Lundi | Fermé
+
+#  ================================================================
+#   INFOS DU SITE  (annonce : laissez vide pour la cacher)
+#  ================================================================
+
+== INFOS
+annonce:
+telephone: 07 87 60 12 34
+accroche: Pâte biga napolitaine et bons produits, cuite au camion devant vous. À emporter, du mardi au dimanche.
+note_google: 4,9
+avis_google: 375
+bandeau: Pizzaiolo champion du monde 2024 en équipe, Pâte biga napolitaine, La Cadière-d'Azur, 07 87 60 12 34
