@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E0E0E">
+<meta name="dex-site" content="Pizza and Co">
+<meta name="dex-repo" content="pizzaandco83/pizzaandco83.github.io">
+<meta name="dex-url" content="https://pizzaandco83.github.io/">
+<meta name="dex-file" content="carte.txt">
+<meta name="dex-branch" content="main">
+<meta name="dex-contact" content="Titouan (Dex Studio)">
+<title>Modifier la carte</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="editeur.css">
+<script src="editeur.js" defer></script>
+</head>
+<body>
+<header class="haut">
+  <div class="haut-in">
+    <img class="haut-logo" src="logo-dex.svg" alt="Dex Studio" width="106" height="24">
+    <a class="haut-site" data-site-url href="../" target="_blank" rel="noopener noreferrer"><span data-site>Pizza and Co</span></a>
+  </div>
+</header>
+<main id="app" class="page" aria-live="polite">
+  <p class="chargement">Chargement…</p>
+</main>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="barre" class="barre" hidden>
+  <div class="barre-in">
+    <p id="etat" class="barre-etat">Tout est enregistré</p>
+    <div class="barre-btns">
+      <button id="annuler" type="button" class="btn btn-fantome" hidden>Annuler</button>
+      <button id="enregistrer" type="button" class="btn btn-orange" disabled>Enregistrer</button>
+    </div>
+  </div>
+</div>
+<noscript><p class="page">Cette page a besoin de JavaScript pour fonctionner.</p></noscript>
+</body>
+</html>
