@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://pizzaandco83.github.io/">
 <meta property="og:image" content="https://pizzaandco83.github.io/images/photo-pizza.jpg">
 <link rel="canonical" href="https://pizzaandco83.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza and Co","url":"https://pizzaandco83.github.io/","image":"https://pizzaandco83.github.io/images/photo-pizza.jpg","telephone":"+33787601234","address":{"@type":"PostalAddress","streetAddress":"121 route de la Cadière","postalCode":"83740","addressLocality":"La Cadière-d'Azur","addressRegion":"Var","addressCountry":"FR"},"servesCuisine":["Pizza","Pizza napolitaine","Italien"],"priceRange":"€","acceptsReservations":false,"sameAs":["https://www.instagram.com/_pizza.and.co_/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"17:30","closes":"21:30"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza and Co","url":"https://pizzaandco83.github.io/","image":"https://pizzaandco83.github.io/images/photo-pizza.jpg","telephone":"+33787601234","address":{"@type":"PostalAddress","streetAddress":"121 route de la Cadière","postalCode":"83740","addressLocality":"La Cadière-d'Azur","addressRegion":"Var","addressCountry":"FR"},"servesCuisine":["Pizza","Pizza napolitaine","Italien"],"priceRange":"€","acceptsReservations":false,"sameAs":["https://www.instagram.com/_pizza.and.co_/","https://www.facebook.com/pizzaandco83/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"17:30","closes":"21:30"}]}</script>
 <title>Pizza and Co - Food truck pizza à La Cadière-d'Azur</title>
 <meta name="description" content="Pizza and Co, food truck pizza à La Cadière-d'Azur (Var). Pâte biga napolitaine, pizzaiolo champion du monde 2024 en équipe. Du mardi au dimanche, 17h30-21h30. 07 87 60 12 34.">
 <style>
@@ -52,9 +52,14 @@ section{scroll-margin-top:70px}
 .nav{display:none;gap:22px;margin-left:auto}
 .nav a{text-decoration:none;font-weight:700;font-size:15px;opacity:.8}
 .nav a:hover{opacity:1;color:var(--gold)}
-@media (min-width:760px){.nav{display:flex}.top .call{margin-left:0!important}}
-.call{margin-left:auto;display:flex;align-items:center;gap:8px;height:42px;padding:0 16px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:15px;border-radius:99px}
+@media (min-width:760px){.nav{display:flex}.top .call{margin-left:0!important}.top .ig{margin-left:0;margin-right:0}}
+.call{display:flex;align-items:center;gap:8px;height:42px;padding:0 16px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:15px;border-radius:99px}
 .call svg{width:16px;height:16px}
+.ig{margin-left:auto;flex:none;width:42px;height:42px;display:grid;place-items:center;border:1px solid #544a42;border-radius:99px;color:var(--cream);margin-right:-6px}
+.ig svg{width:20px;height:20px}
+.ig:hover{color:var(--gold);border-color:var(--gold)}
+.top .fb{margin-left:0}
+@media (max-width:370px){.top .ig{width:38px;height:38px}.top .wrap{gap:10px}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:26px 0 40px}
@@ -143,6 +148,13 @@ h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size
 .four .grid .ph{aspect-ratio:4/5}
 .four .grid .ph:nth-child(2){transform:translateY(18px)}
 .four .truck{aspect-ratio:1366/585;margin-top:40px}
+.social{padding-top:10px;padding-bottom:10px}
+.social-card{display:grid;gap:18px;padding:24px 20px;border-radius:22px;background:linear-gradient(135deg,#2a1f19,#1e1916);box-shadow:0 0 0 1px var(--line);position:relative;overflow:hidden}
+.social-card::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:linear-gradient(180deg,var(--green) 0 33.3%,var(--cream) 33.3% 66.6%,var(--red) 66.6%)}
+.social-card h2{margin:4px 0 8px}
+.social-card p{color:var(--muted);max-width:42ch}
+.social-btns{display:grid;gap:10px}
+@media (min-width:760px){.social-card{grid-template-columns:1fr auto;align-items:center;padding:30px 34px}.social-btns{grid-template-columns:auto auto}.social-btns .btn.line{grid-column:1/-1}}
 .gal-t{font-family:var(--marker);font-weight:400;color:var(--gold);font-size:clamp(22px,5.6vw,28px);margin:44px 0 14px;transform:rotate(-1deg)}
 .galerie{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .galerie .ph{aspect-ratio:1}
@@ -252,6 +264,8 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
   <div class="wrap">
     <a class="brand" href="#" aria-label="Pizza and Co, haut de page"><b>Pizza <i>&amp;</i> Co</b></a>
     <nav class="nav"><a href="#champion">Le champion</a><a href="#carte">La carte</a><a href="#venir">Horaires</a></nav>
+    <a class="ig" href="https://www.instagram.com/_pizza.and.co_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Pizza and Co"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+    <a class="ig fb" href="https://www.facebook.com/pizzaandco83/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Pizza and Co"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></svg></a>
     <a class="call" href="tel:+33787601234"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Appeler</span></a>
   </div>
 </header>
@@ -359,6 +373,23 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
   </div>
 </section>
 
+<section class="block social" id="instagram" aria-labelledby="social-t">
+  <div class="wrap">
+    <div class="social-card">
+      <div class="social-txt">
+        <span class="kick">nous suivre</span>
+        <h2 id="social-t">Sur nos réseaux</h2>
+        <p>La pizza du moment et les nouveautés, c'est sur notre Instagram et notre page Facebook.</p>
+      </div>
+      <div class="social-btns">
+        <a class="btn red" href="https://www.instagram.com/_pizza.and.co_/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@_pizza.and.co_</a>
+        <a class="btn cream" href="https://www.facebook.com/pizzaandco83/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></svg>Pizza and Co</a>
+        <a class="btn line" href="https://ig.me/m/_pizza.and.co_" target="_blank" rel="noopener noreferrer">Nous écrire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="venir" aria-labelledby="venir-t" style="padding-top:10px">
   <div class="wrap">
     <span class="kick">on vous attend</span>
@@ -389,7 +420,7 @@ footer nav a{text-decoration:none;color:var(--cream);font-weight:700;border:1px 
 <footer>
   <div class="wrap">
     <a class="brand" href="#"><b>Pizza <i>&amp;</i> Co</b></a>
-    <nav aria-label="Réseaux"><a href="https://www.instagram.com/_pizza.and.co_/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://ig.me/m/_pizza.and.co_" target="_blank" rel="noopener noreferrer">Nous écrire</a></nav>
+    <nav aria-label="Réseaux"><a href="https://www.instagram.com/_pizza.and.co_/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/pizzaandco83/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://ig.me/m/_pizza.and.co_" target="_blank" rel="noopener noreferrer">Nous écrire</a></nav>
     <p>121 route de la Cadière, 83740 La Cadière-d'Azur. <span data-i="telephone">07 87 60 12 34</span></p>
     <p><a href="mentions-legales.html">Mentions légales et confidentialité</a>. Photos non contractuelles.</p>
     <a class="dex" href="#"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cGF0aCBkPSJNMTYgMTIgSDU4IEE0OCA0OCAwIDAgMSA1OCAxMDggSDE2IFExMiAxMDggMTIgMTA0IFYxNiBRMTIgMTIgMTYgMTIgWiIgZmlsbD0iIzBlMGUwZSIvPjxwYXRoIGQ9Ik00MCA0MSBMNjEgNjAgTDQwIDc5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjY4IiB5PSI3NC41IiB3aWR0aD0iMjIiIGhlaWdodD0iMTAiIHJ4PSI1IiBmaWxsPSIjZmY2YjFmIi8+PC9zdmc+" alt="">Site réalisé par Dex Studio</a>
